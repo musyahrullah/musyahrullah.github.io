@@ -52,7 +52,7 @@ main.scroll-reveal-ready > [data-scroll-reveal].is-visible {
 }
 
 main > section.sidebar-navigation-fade-in {
-  animation: sidebar-navigation-fade-in 360ms ease-out;
+  animation: sidebar-navigation-fade-in 1200ms ease-out;
 }
 
 @media (max-width: 640px) {
@@ -62,7 +62,7 @@ main > section.sidebar-navigation-fade-in {
   }
 
   main > section.sidebar-navigation-fade-in {
-    animation-duration: 280ms;
+    animation-duration: 1200ms;
   }
 }
 
